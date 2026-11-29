@@ -24,7 +24,7 @@ limitations under the License.
 namespace tflite {
 namespace micro {
 
-using TflmOpResolver = MicroMutableOpResolver<118>;
+using TflmOpResolver = MicroMutableOpResolver<119>;
 
 inline TfLiteStatus CreateOpResolver(TflmOpResolver& op_resolver) {
   TF_LITE_ENSURE_STATUS(op_resolver.AddAbs());
@@ -119,6 +119,7 @@ inline TfLiteStatus CreateOpResolver(TflmOpResolver& op_resolver) {
   TF_LITE_ENSURE_STATUS(op_resolver.AddRfft());
   TF_LITE_ENSURE_STATUS(op_resolver.AddRound());
   TF_LITE_ENSURE_STATUS(op_resolver.AddRsqrt());
+  TF_LITE_ENSURE_STATUS(op_resolver.AddScatterNd());
   TF_LITE_ENSURE_STATUS(op_resolver.AddSelectV2());
   TF_LITE_ENSURE_STATUS(op_resolver.AddShape());
   TF_LITE_ENSURE_STATUS(op_resolver.AddSin());

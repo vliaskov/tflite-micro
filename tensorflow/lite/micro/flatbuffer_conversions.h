@@ -314,6 +314,9 @@ TfLiteStatus ParseRound(const Operator* op, BuiltinDataAllocator* allocator,
 TfLiteStatus ParseRsqrt(const Operator* op, BuiltinDataAllocator* allocator,
                         void** builtin_data);
 
+TfLiteStatus ParseScatterNd(const Operator* op, BuiltinDataAllocator* allocator,
+                            void** builtin_data);
+
 TfLiteStatus ParseSelect(const Operator* op, BuiltinDataAllocator* allocator,
                          void** builtin_data);
 
@@ -516,6 +519,7 @@ using micro::ParseReverseV2;
 using micro::ParseRightShift;
 using micro::ParseRound;
 using micro::ParseRsqrt;
+using micro::ParseScatterNd;
 using micro::ParseSelect;
 using micro::ParseSelectV2;
 using micro::ParseShape;

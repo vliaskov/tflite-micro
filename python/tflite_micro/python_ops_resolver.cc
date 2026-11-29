@@ -113,6 +113,7 @@ PythonOpsResolver::PythonOpsResolver() {
   AddRfft();
   AddRound();
   AddRsqrt();
+  AddScatterNd();
   AddSelectV2();
   AddShape();
   AddSin();

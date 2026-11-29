@@ -326,6 +326,7 @@ tflm_kernel_cc_library(
         "resize_nearest_neighbor.cc",
         "reverse.cc",
         "round.cc",
+        "scatter_nd.cc",
         "select.cc",
         "shape.cc",
         "slice.cc",
@@ -1435,6 +1436,20 @@ tflm_cc_test(
     name = "round_test",
     srcs = [
         "round_test.cc",
+    ],
+    deps = [
+        ":kernel_runner",
+        "//tensorflow/lite/micro:micro_common",
+        "//tensorflow/lite/micro:op_resolvers",
+        "//tensorflow/lite/micro:test_helpers",
+        "//tensorflow/lite/micro/testing:micro_test",
+    ],
+)
+
+tflm_cc_test(
+    name = "scatter_nd_test",
+    srcs = [
+        "scatter_nd_test.cc",
     ],
     deps = [
         ":kernel_runner",

@@ -22,7 +22,7 @@ limitations under the License.
 namespace tflite {
 
 // Number of all built-in operators currently supported by TFLM.
-constexpr unsigned int kBuiltinOpsCount = 104;
+constexpr unsigned int kBuiltinOpsCount = 105;
 
 // Populates all built-in operators into any MicroMutableOpResolver.
 template <unsigned int tOpCount>
@@ -108,6 +108,7 @@ TfLiteStatus RegisterBuiltinOps(MicroMutableOpResolver<tOpCount>& resolver) {
   TF_LITE_ENSURE_STATUS(resolver.AddReverseV2());
   TF_LITE_ENSURE_STATUS(resolver.AddRound());
   TF_LITE_ENSURE_STATUS(resolver.AddRsqrt());
+  TF_LITE_ENSURE_STATUS(resolver.AddScatterNd());
   TF_LITE_ENSURE_STATUS(resolver.AddSelectV2());
   TF_LITE_ENSURE_STATUS(resolver.AddShape());
   TF_LITE_ENSURE_STATUS(resolver.AddSin());

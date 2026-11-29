@@ -595,6 +595,12 @@ class MicroMutableOpResolver : public MicroOpResolver {
       const TFLMRegistration& registration = Register_RSQRT()) {
     return AddBuiltin(BuiltinOperator_RSQRT, registration, ParseRsqrt);
   }
+
+  TfLiteStatus AddScatterNd(
+      const TFLMRegistration& registration = Register_SCATTER_ND()) {
+    return AddBuiltin(BuiltinOperator_SCATTER_ND, registration,
+                      ParseScatterNd);
+  }
   TfLiteStatus AddSelectV2(
       const TFLMRegistration& registration = Register_SELECT_V2()) {
     return AddBuiltin(BuiltinOperator_SELECT_V2, registration, ParseSelectV2);
